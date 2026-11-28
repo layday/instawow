@@ -183,8 +183,8 @@ Plug-ins
 for arbitrary hosts and add new commands to the CLI.  You will find a sample
 plug-in in ``tests/plugin``.
 
-Configuration directories
-~~~~~~~~~~~~~~~~~~~~~~~~~
+Data persistence
+~~~~~~~~~~~~~~~~
 
 *instawow* conforms to the XDG base directory standard and will respect
 XDG environment variables on all platforms, if set. The following
@@ -199,6 +199,13 @@ On macOS and Windows, the configuration and state directories are combined if XD
 
 The active directory paths are printed by ``instawow debug config``
 and the cache can be purged with ``instawow cache clear``.
+
+Partial configuration
+~~~~~~~~~~~~~~~~~~~~~
+
+Access tokens can be stored separately in ``config.access_tokens.json``.
+This can be used to encrypt the tokens when *instawow* is
+configured declaratively (with e.g. Nix or Guix).
 
 Metadata sourcing
 -----------------
