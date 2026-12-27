@@ -61,7 +61,7 @@ jobs:
           name: packages
           path: ./dist
       - name: Install uv for Python ${{ matrix.python }}
-        uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
+        uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
         with:
           python-version: ${{ matrix.python }}
       - name: Install nox
@@ -114,7 +114,7 @@ jobs:
           name: packages
           path: ./dist
       - name: Install uv for Python ${{ matrix.python }}
-        uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
+        uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
         with:
           python-version: ${{ matrix.python }}
       - name: Install nox
@@ -138,13 +138,13 @@ jobs:
         with:
           persist-credentials: false
       - name: Install uv for Python 3.15
-        uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
+        uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
         with:
           python-version: "3.15"
       - name: Install nox
         run: uv tool install -p 3.15 nox
       - name: Install Node for Prettier
-        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v6
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v6
         with:
           node-version: "22"
       - name: Lint
@@ -169,7 +169,7 @@ jobs:
           pattern: coverage-data-*
           merge-multiple: true
       - name: Install uv for Python 3.15
-        uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
+        uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
         with:
           python-version: "3.15"
       - name: Install nox
